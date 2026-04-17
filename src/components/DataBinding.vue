@@ -52,10 +52,10 @@ const id = ref('');
 
 <style>
 .red{
-  color: #ff0000;
+  color: #ffd000;
 }
 .blue{
-  color: #0000ff;
+  color: #05f839;
 }
 
 
